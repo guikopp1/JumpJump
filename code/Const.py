@@ -14,7 +14,7 @@ ENTITY_SPEED = {
 
 
 # M
-MENU_OPTION = ('NEW GAME 1P',
+MENU_OPTION = ('JOGAR',
                'NEW GAME 2P - COOPERATIVE',
                'NEW GAME 2P - COMPETITIVE',
                'SCORE',
@@ -23,3 +23,4 @@ MENU_OPTION = ('NEW GAME 1P',
 # W
 WINDOW_WIDTH = 576
 WINDOW_HEIGHT = 324
+

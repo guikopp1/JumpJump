@@ -19,6 +19,7 @@ class Menu:
             self.window.blit(source=self.surf, dest=self.rect)
             self.menu_text(90, "Jump", COLOR_BLUE, ((WINDOW_WIDTH / 2), 70))
             self.menu_text(100, "Jump", COLOR_PINK, ((WINDOW_WIDTH / 2), 110))
+            self.menu_text(20, "Pressione ENTER para JOGAR e ESPAÇO para PULAR", COLOR_BLUE, ((WINDOW_WIDTH / 2), 180))
 
             for i in range(len(MENU_OPTION)):
                 if i == menu_option:
