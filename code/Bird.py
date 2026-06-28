@@ -10,7 +10,7 @@ class Bird(Entity):
     def __init__(self, position):
         super().__init__("bird", position)
 
-        self.surf = pygame.transform.scale(self.surf, (48, 48))
+        self.surf = pygame.transform.scale(self.surf, (32, 48))
         self.rect = self.surf.get_rect(topleft=position)
 
         self.velocity = 0

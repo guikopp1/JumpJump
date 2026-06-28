@@ -87,13 +87,13 @@ class Level:
                 if ent.name.startswith("pipe"):
 
                     if self.player.rect.colliderect(ent.rect):
-                        return
+                        return self.score
 
             if self.player.rect.bottom >= WINDOW_HEIGHT:
-                return
+                return self.score
 
             if self.player.rect.top <= 0:
-                return
+                return self.score
 
             for ent in self.entity_list:
 
